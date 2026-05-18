@@ -1,4 +1,4 @@
-# 📊 Superstore Sales Data Analysis (Python | Pandas)
+# 📊 Retail Business Performance Analysis (Python | Pandas)
 
 ## 📌 Project Overview
 This project focuses on performing **Exploratory Data Analysis (EDA)** on the Superstore Sales dataset. The goal is to analyze sales, profit, discounts, customer behavior, and regional performance to extract meaningful business insights and identify profitable business strategies.
